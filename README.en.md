@@ -1,6 +1,6 @@
 # Article Distiller
 
-[中文](README.md) · **English** | [Install](#install) · [Example](examples/interview.en.md) · [Who it’s for](#who-it-is-for)
+[中文](README.md) · **English** | [Install](#install) · [Example](examples/big-sleep.en.md) · [Who it’s for](#who-it-is-for)
 
 **You may have spent six months thinking about it. You just haven’t written it down yet.**
 
@@ -8,21 +8,19 @@ Article Distiller is a writing skill for people who think things through with AI
 
 ![A tape recorder and crumpled drafts sit beside a glass still. A single drop of ink falls toward a blank page.](assets/cover.webp)
 
-## How the question changed
+## How did Cristiano Ronaldo end up in an essay about AI?
 
-A conversation began with a practical problem. If a candidate might be reading live AI suggestions, what could an interviewer ask?
+The Big Sleep Theory starts with a joke. Say I spend a month solving a problem. Six months later, a model update lets me solve it with a single prompt. Why didn’t I just sleep through that month?
 
-**Halfway through**, there were already several ideas. Interrupt, return to an earlier detail, and ask what the candidate actually changed. Was it the ad or the game? Stop there and you have a list of interview techniques.
+As we talked, I noticed something odd about my own habits. Some days I want AI to finish the job and spare me the details. Other times I have the answer and still spend hours figuring out how it works.
 
-**Then the interviewer began to question the interruption itself.** When I say “hang on,” do I want to hear more about the work, or am I trying to catch someone before they can read a prompt?
+**A chat from July 2024 put a face to that second impulse.** I was practicing the power clean. GPT and I got into how muscles work together and how the nervous system coordinates them. I’d just remarked on how long all this would take to learn. Two minutes later I was asking about Cristiano Ronaldo’s knuckleball free kicks.
 
-An earlier experience mattered here. The team had gone back to a résumé and realized they’d underestimated the candidate’s work on their first look at the portfolio. If they could miss something right in front of them, how much could they tell from a few seconds of silence on a video call?
+Summarize that as “AI makes learning more efficient” and you lose those two minutes. I’d answered one question and promptly found myself another.
 
-The published essay kept the practical questions. It saved the last one for the interviewer.
+> It seems to be getting easier and easier to come away with an answer without coming away with an understanding.
 
-> If I knew for certain this candidate wasn’t using AI, would I still ask them this question?
-
-[Read the published essay](https://aizhiz.com/posts/interviewing-candidates-using-ai/) · [Try the exercise and compare drafts](examples/interview.en.md)
+[Read the published essay](https://aizhiz.com/posts/ai-big-sleep-theory/) · [Try the Big Sleep exercise](examples/big-sleep.en.md)
 
 ## Install
 
@@ -45,7 +43,7 @@ first and what changed my mind. Keep suggestions I never adopted
 separate from my views. Tell me if a source is missing.
 ```
 
-**Starting fresh?** Paste the [interview exercise](examples/interview.en.md) into your assistant. Then open the comparison draft. Did the assistant turn an idea for next time into a claim that it worked?
+**Starting fresh?** Paste the [Big Sleep exercise](examples/big-sleep.en.md) into your assistant. Then open the comparison draft. Did it capture two impulses in the same person, or did it divide people into two camps?
 
 ## Who it is for
 
