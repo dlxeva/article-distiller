@@ -4,9 +4,43 @@
 
 Turn a conversation into an essay. Draw on earlier notes, drafts, and project records to show how an idea took shape.
 
-[Install](#install) · [Try it on a conversation](#try-it-on-a-conversation) · [More ways to use it](#more-ways-to-use-it) · [Skill instructions in Chinese](SKILL.md)
+[Install](#install) · [Try it on a conversation](#try-it-on-a-conversation) · [Who it’s for](#who-it-is-for) · [Skill instructions in Chinese](SKILL.md)
 
 ![A tape recorder and crumpled drafts sit beside a glass still. A single drop of ink falls toward a blank page.](assets/cover.webp)
+
+## How I write an essay
+
+I’ve talked to GPT about all sorts of things. Most of those conversations end there. I have no plans to turn them into essays.
+
+Every so often I come across something I want to say a few words about. I open a new chat. Once, on a train, I saw that an extraction shooter was about to enter playtesting. I wanted to talk through why I had my doubts about it.
+
+As we talk, GPT brings up things we’ve discussed before. Sometimes it’s an example I gave, sometimes an opinion I held pretty firmly a few months ago. Would I still say that about this game? A conversation about one upcoming release can turn into a question about a whole genre. Why did so many studios suddenly want to build a game around a format that had been around for years?
+
+That’s when I reach for Article Distiller.
+
+> Turn this discussion into an essay. Keep the question I started with and the part that made me reconsider.
+
+I check the draft against the conversation. Did a “maybe” turn into a certainty? Did a paragraph that reads beautifully start out as GPT’s opinion? Sometimes the line I most wanted to keep disappeared when the model cleaned up the transcript. I put those things right, edit the prose, and publish.
+
+## Who it is for
+
+Try this skill if you often explore a question in depth with AI, only to find that your best examples are scattered across several chats and the final summary gives you just the conclusion.
+
+**You can start with a single conversation.** A voice transcript or a few earlier drafts can work too. Which older sources the assistant can use depends on its access. Article Distiller itself can’t retrieve chats from other accounts or applications.
+
+If all you have is a topic, ask for possible angles first. Start drafting once you have a view and an example of your own.
+
+## Why I built it
+
+I’d been experimenting with AI writing for a long time. I tried different prompts and plenty of writing skills other people shared. I kept looking for one that fit the way I worked.
+
+That train ride in December 2025 did lead to a draft. GPT’s version sounded so much like AI that I took it to DeepSeek for another pass. After enough rounds of editing, I thought I might as well write about the process of revising the piece.
+
+Two fields stand out in the [writing brief](https://github.com/dlxeva/writing-copilot/blob/66d68d3846781ae9083557bae9aee63fbca4e093/01_Workbench/current_brief.md) I kept in my repository in January 2026. One asks for the central insight. The other asks for an example that backs it up.
+
+**By the time I could fill in those two fields, I’d already done the hardest part of writing the essay.**
+
+In late September 2026, we began turning this way of working into Article Distiller. Those two fields still matter. Now I can ask the assistant to find them in the discussion we’ve already had and show how I got there.
 
 ## Why did this cover take so many tries?
 
@@ -54,11 +88,11 @@ For other clients, [download the ZIP](https://github.com/dlxeva/article-distille
 
 ## Try it on a conversation
 
-Use this prompt in a conversation that’s already a few turns deep. Attach relevant drafts, notes, or project records, or point your assistant to files it has permission to read.
+Use this prompt in a conversation that’s already a few turns deep. If an important source is missing, attach it or point the assistant to a file it can read.
 
 ```text
-Use Article Distiller to revisit our discussion and the earlier material
-I’ve pointed you to. Pick one disagreement or judgment worth exploring
+Use Article Distiller to revisit our discussion and any accessible
+sources we discussed. Pick one disagreement or judgment worth exploring
 and write a short essay about it.
 
 Go back to where the idea first came up. Who proposed it?
